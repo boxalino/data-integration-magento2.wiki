@@ -34,3 +34,5 @@ Boxalino Account Name, ApiKey and the ApiSecret are provided by Boxalino on your
    * _Customer_ will control the instant user data sync, if it has been integrated.
    * _Orders_ will control the instant order data sync, if it has been integrated.
    * _Boxalino Endpoint_ is the public service to which the full data syncs requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
+
+> The instant is only integrated via Magento2 MVIEW functionality. Please review the wiki pages in regards to Integrations.
