@@ -1,4 +1,4 @@
-> If your project has the [Data Exporter Layer](https://github.com/boxalino/exporter-magento2) integrated, please disable.
+> If your project has the [Data Exporter Layer](https://github.com/boxalino/exporter-magento2) integrated, **it must be disabled or un-installed**.
 
 In the Magento2 back-end, the configurations are in the Stores >> Configurations >> **Boxalino Data Integration tab** path.
 
