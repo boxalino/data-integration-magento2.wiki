@@ -6,6 +6,18 @@ https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Stra
 This repository will provide the elements used for creating the console command & cron job.
 This will facilitate dynamic configuration for your project and will provide the recommended plug-and-play flow.
 
+##### 1. Declare which documents are loaded for a given integration mode
+For example, in the case of the product-full integration, the following documents are needed:
+https://github.com/boxalino/rtux-integration-magento2/blob/3.0.0/etc/di_config/product-full.xml
+
+Each of the _docHandlers_ defined on the _ProductIntegrationHandlerInterface_ will export in the given order the content required for the processing of the data index.
+
+##### 2. Declare a CLI command
+Due to the dependency to data-integration-doc-php library, there are pre-included structures that are compatible with every integration mode and needs.
+
+For example, in order to add the boxalino:di:product:full command, the following must be added to your di.xml:
+https://github.com/boxalino/rtux-integration-magento2/blob/3.0.0/etc/di_config/product-command.xml
+
 ### Console Command
 
 The repository allows to trigger the DI process via a command line.
