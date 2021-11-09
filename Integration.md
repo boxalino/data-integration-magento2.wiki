@@ -6,8 +6,10 @@ This will allow to:
 3. create custom data providers for the Data Integration schemas
 4. handle crons, indexers and integration strategies 
 
-In your data-integration (boxalino-di) plugin, add the desired configurations to your project di.xml.
-Sample configurations are available on tag 3.0.0 from the [rtux-integration-magento2 library](https://github.com/boxalino/rtux-integration-magento2/tree/3.0.0/etc/di_config):
+**In your data-integration (boxalino-di) plugin, add the desired configurations to your project di.xml.**
+
+> Sample configurations are available on tag 3.0.0 from the [rtux-integration-magento2 library](https://github.com/boxalino/rtux-integration-magento2/tree/3.0.0/etc/di_config)
+
 1. For adding attribute definitions, review https://github.com/boxalino/rtux-integration-magento2/blob/3.0.0/etc/di_config/doc_attribute.xml
 2. For exporting the attribute values (multiselect, options, etc) and more, check https://github.com/boxalino/rtux-integration-magento2/blob/3.0.0/etc/di_config/doc_attribute_value.xml
 3. For declaring the product content property handlers and data providers - https://github.com/boxalino/rtux-integration-magento2/blob/3.0.0/etc/di_config/doc_product.xml
