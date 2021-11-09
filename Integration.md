@@ -1,5 +1,3 @@
-**Up-to-date information on [M2 Data Integration confluence page](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/719978504/M2+Data+Integration+DI+Layer)**
-
 As a practice, in order to keep integrations isolated ([API-context](https://github.com/boxalino/rtux-magento2) from [Data Integration-context](https://github.com/boxalino/data-integration-magento2)), we recommend to create a new plugin in your project vendor.
 
 This will allow to:
