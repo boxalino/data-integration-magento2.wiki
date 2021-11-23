@@ -6,6 +6,8 @@ https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Stra
 This repository will provide the elements used for creating the console command & cron job.
 This will facilitate dynamic configuration for your project and will provide the recommended plug-and-play flow.
 
+**For a default Magento2 - DI integration it is sufficient to only update your Integration Layer di.xml**
+
 ##### 1. Add property handlers to the document handlers
 For example, in the case of the doc_product, the following properties are available out of the box:
 https://github.com/boxalino/rtux-integration-magento2/blob/3.0.0/etc/di_config/doc_product.xml
