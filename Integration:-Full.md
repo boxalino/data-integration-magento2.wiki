@@ -26,6 +26,9 @@ Due to the dependency to data-integration-doc-php library, there are pre-include
 For example, in order to add the boxalino:di:product:full command, the following must be added to your di.xml:
 https://github.com/boxalino/rtux-integration-magento2/blob/3.0.0/etc/di_config/product-command.xml
 
+> The above content for doc_product / product-full / product-command **is, respectively, available for the orders and users data export**. Please review the available structures in the di_config folder of the latest available tags for the rtux-integration-magento2 guidelines repository https://github.com/boxalino/rtux-integration-magento2/tree/3.0.0/etc/di_config
+
+
 ### Console Command
 
 The repository allows to trigger the DI process via a command line.
