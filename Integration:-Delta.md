@@ -8,11 +8,17 @@ This will facilitate dynamic configuration for your project and will provide the
 
 **For a default Magento2 - DI integration it is sufficient to only update your Integration Layer di.xml**
 
+
+***
 #### Before you continue
 Decide how your project is supposed to handle delta syncs:
 1. **With the use of a CLI command** : the conditional for export will rely on the updated_at/ created_at field from the entity talbes (customer, order, product) (ex: [for user](https://github.com/boxalino/data-integration-magento2/blob/1.2.0/Model/ResourceModel/Document/User/ModeIntegrator.php#L34), [for product](https://github.com/boxalino/data-integration-magento2/blob/1.2.0/Model/ResourceModel/Document/Product/ModeIntegrator.php#L32), [for order](https://github.com/boxalino/data-integration-magento2/blob/1.2.0/Model/ResourceModel/Document/Order/ModeIntegrator.php#L33))
 2. **With the use of an indexer** : same conditional as on option #1
 3. **With the use of the MVIEW indexer** : same conditional as on option #1 + the updated entity ids flagged in the designated MVIEW tables for entity
+
+
+***
+
 
 ### 1. Declare the delta document handlers
 For example, in the case of the doc_product, the following doc_X files are available out of the box:
