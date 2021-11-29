@@ -35,10 +35,8 @@ Use the files <type>-delta.xml, indexer-<type>.xml, mview-<type>.xml, for each *
 You can also create a crontab.xml for your cron needs.
 
 ##### 3. Review the di-delta full configurations
-For example, in order to add the boxalino:di:delta:X command, the following must be added to your di.xml:
+If you add the bellow services definitions to your di.xml, the delta CLI commands will be available for all content types:
 https://github.com/boxalino/rtux-integration-magento2/blob/3.1.0/etc/di_config/di-delta.xml
-
-> The above content for product-delta.xml / indexer-product.xml / mview-product.xml **is, respectively, available for the orders and users data export**. Please review the available structures in the di_config folder of the latest available tags for the rtux-integration-magento2 guidelines repository https://github.com/boxalino/rtux-integration-magento2/tree/3.1.0/etc/di_config
 
 
 ### Console Command
