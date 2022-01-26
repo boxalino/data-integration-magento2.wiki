@@ -15,3 +15,6 @@ This will allow to:
 3. For declaring the product content property handlers and data providers - https://github.com/boxalino/rtux-integration-magento2/blob/3.0.0/etc/di_config/doc_product.xml
 
 For further requirements on running FULL data syncs, review [Integration:Full page](https://github.com/boxalino/data-integration-magento2/wiki/Integration:-Full)
+
+For further requirements on running DELTA data syncs, review [Integration:Delta page]
+(https://github.com/boxalino/data-integration-magento2/wiki/Integration:-Delta)
