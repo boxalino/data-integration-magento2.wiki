@@ -3,7 +3,7 @@
 https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Strategies#FULL-DATA-INTEGRATION
 
 ## Integration
-This repository will provide the elements used for creating the console command & cron job.
+This repository will provide the elements used for creating the console command.
 This will facilitate dynamic configuration for your project and will provide the recommended plug-and-play flow.
 
 **For a default Magento2 - DI integration it is sufficient to only update your Integration Layer di.xml**
