@@ -29,7 +29,7 @@ Boxalino Account Name, ApiKey and the ApiSecret are provided by Boxalino on your
 
 > Full & Delta data integration processes can be handled with the use of CLI commands. Please review the wiki pages in regards to Integrations.
 
-#### Instant Update Configuration
+#### Instant Update Configuration (to be released)
    * _Product_ will control the instant product data sync, if it has been integrated.
    * _Customer_ will control the instant user data sync, if it has been integrated.
    * _Orders_ will control the instant order data sync, if it has been integrated.
