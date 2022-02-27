@@ -29,16 +29,16 @@ https://github.com/boxalino/rtux-integration-magento2/blob/3.1.2/etc/di_config/p
 **Based on the chosen integration option, review the relevant content from the [di-config](https://github.com/boxalino/rtux-integration-magento2/tree/3.1.2/etc/di_config) folder**
 
 ##### 1. For cli-command only
-Use the files <type>-delta.xml and <type>-command.xml, for each **type**: _product_,_order_,_user_
+Use the files `<type>-delta.xml` and `<type>-command.xml`, for each **type**: _product_,_order_,_user_
 
 ##### 2. For indexer only
-Use the files <type>-delta.xml and indexer-<type>.xml, cron-indexer.xml for each **type**: _product_,_order_,_user_
+Use the files `<type>-delta.xml` and `indexer-<type>.xml`, `cron-indexer.xml` for each **type**: _product_,_order_,_user_
 
 ##### 3. For MVIEW integration
-Use the files <type>-delta.xml, indexer-<type>.xml, mview-<type>.xml, cron-mview.xml for each **type**: _product_,_order_,_user_
+Use the files `<type>-delta.xml`, `indexer-<type>.xml`, `mview-<type>.xml`, `cron-mview.xml` for each **type**: _product_,_order_,_user_
 
 ##### 4. For MVIEW CLI integration
-Use the files <type>-delta.xml, indexer-<type>.xml, mview-<type>.xml, di-delta-mview.xml for each **type**: _product_,_order_,_user_
+Use the files `<type>-delta.xml`, `indexer-<type>.xml`, `mview-<type>.xml`, `di-delta-mview.xml` for each **type**: _product_,_order_,_user_
 
 ### 3. Review the di-delta full configurations
 If you add the bellow services definitions to your di.xml, the delta CLI commands will be available for all content types:
