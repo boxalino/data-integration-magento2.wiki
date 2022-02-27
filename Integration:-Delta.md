@@ -12,9 +12,10 @@ This will facilitate dynamic configuration for your project and will provide the
 ***
 #### Before you continue
 Decide how your project is supposed to handle delta syncs:
-1. **With the use of a CLI command** : the conditional for export will rely on the updated_at/ created_at field from the entity talbes (customer, order, product) (ex: [for user](https://github.com/boxalino/data-integration-magento2/blob/1.2.0/Model/ResourceModel/Document/User/ModeIntegrator.php#L34), [for product](https://github.com/boxalino/data-integration-magento2/blob/1.2.0/Model/ResourceModel/Document/Product/ModeIntegrator.php#L32), [for order](https://github.com/boxalino/data-integration-magento2/blob/1.2.0/Model/ResourceModel/Document/Order/ModeIntegrator.php#L33))
-2. **With the use of an indexer** : same conditional as on option #1
-3. **With the use of the MVIEW indexer** : same conditional as on option #1 + the updated entity ids flagged in the designated MVIEW tables for entity
+1. **With the use of a CLI command** : the conditional for export will rely on the updated_at/ created_at field from the entity tables (customer, order, product) (ex: [for user](https://github.com/boxalino/data-integration-magento2/blob/1.2.0/Model/ResourceModel/Document/User/ModeIntegrator.php#L34), [for product](https://github.com/boxalino/data-integration-magento2/blob/1.2.0/Model/ResourceModel/Document/Product/ModeIntegrator.php#L32), [for order](https://github.com/boxalino/data-integration-magento2/blob/1.2.0/Model/ResourceModel/Document/Order/ModeIntegrator.php#L33))
+2. **With the use of an indexer** : same conditional as on option #1 (scheduled via cron)
+3. **With the use of the MVIEW indexer** : updates the flagged entity IDs in the designated MVIEW tables (scheduled via cron) 
+4. **With the use of the MVIEW CLI command** : updates the flagged IDs in the designated MVIEW tables
 
 
 ***
@@ -22,25 +23,26 @@ Decide how your project is supposed to handle delta syncs:
 
 ### 1. Declare the delta document handlers
 For example, in the case of the doc_product, the following doc_X files are available out of the box:
-https://github.com/boxalino/rtux-integration-magento2/blob/3.1.0/etc/di_config/product_delta.xml
+https://github.com/boxalino/rtux-integration-magento2/blob/3.1.2/etc/di_config/product_delta.xml
 
 ### 2. Add the relevant definitions for your integration method
-**Based on the chosen integration option, review the relevant content from the [di-config](https://github.com/boxalino/rtux-integration-magento2/tree/3.1.0/etc/di_config) folder**
+**Based on the chosen integration option, review the relevant content from the [di-config](https://github.com/boxalino/rtux-integration-magento2/tree/3.1.2/etc/di_config) folder**
 
 ##### 1. For cli-command only
 Use the files <type>-delta.xml and <type>-command.xml, for each **type**: _product_,_order_,_user_
 
-##### 2. For cli-command only
-Use the files <type>-delta.xml and indexer-<type>.xml, for each **type**: _product_,_order_,_user_
+##### 2. For indexer only
+Use the files <type>-delta.xml and indexer-<type>.xml, cron-indexer.xml for each **type**: _product_,_order_,_user_
 
 ##### 3. For MVIEW integration
-Use the files <type>-delta.xml, indexer-<type>.xml, mview-<type>.xml, for each **type**: _product_,_order_,_user_
+Use the files <type>-delta.xml, indexer-<type>.xml, mview-<type>.xml, cron-mview.xml for each **type**: _product_,_order_,_user_
 
-You can also create a crontab.xml for your cron needs.
+##### 4. For MVIEW CLI integration
+Use the files <type>-delta.xml, indexer-<type>.xml, mview-<type>.xml, di-delta-mview.xml for each **type**: _product_,_order_,_user_
 
 ### 3. Review the di-delta full configurations
 If you add the bellow services definitions to your di.xml, the delta CLI commands will be available for all content types:
-https://github.com/boxalino/rtux-integration-magento2/blob/3.1.0/etc/di_config/di-delta.xml
+https://github.com/boxalino/rtux-integration-magento2/blob/3.1.2/etc/di_config/di-delta.xml
 
 
 #### Console Command
@@ -48,10 +50,12 @@ https://github.com/boxalino/rtux-integration-magento2/blob/3.1.0/etc/di_config/d
 The repository allows to trigger the DI process via a command line.
 This is helpful when the project relies on server crons.
 
-* `` php bin/magento boxalino:di:delta:order ``
-* `` php bin/magento boxalino:di:delta:product ``
-* `` php bin/magento boxalino:di:delta:user ``
+* `` php bin/magento boxalino:di:delta:order `` or `` php bin/magento boxalino:di:delta:mview:order ``
+* `` php bin/magento boxalino:di:delta:product `` or `` php bin/magento boxalino:di:delta:mview:product ``
+* `` php bin/magento boxalino:di:delta:user `` or `` php bin/magento boxalino:di:delta:mview:user ``
 
 Optionally, you can configure different run-times for different accounts on your e-shop:
 
 `` php bin/magento boxalino:di:delta:product <account-name> ``
+
+**The MVIEW CLI command does not accept input parameters: the flagged MVIEW ids are deleted at the end of the export.**
