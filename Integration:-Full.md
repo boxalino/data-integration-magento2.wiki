@@ -10,13 +10,13 @@ This will facilitate dynamic configuration for your project and will provide the
 
 ##### 1. Add property handlers to the document handlers
 For example, in the case of the doc_product, the following properties are available out of the box:
-https://github.com/boxalino/rtux-integration-magento2/blob/3.0.0/etc/di_config/doc_product.xml
+https://github.com/boxalino/rtux-integration-magento2/blob/3.1.2/etc/di_config/doc_product.xml
 
 **Since the integration is done in your own integration layer, you can customize each property handler and data provider autonomously of available guidelines.**
 
 ##### 2. Declare which documents are loaded for a given integration mode
 For example, in the case of the product-full integration, the following documents are needed:
-https://github.com/boxalino/rtux-integration-magento2/blob/3.0.0/etc/di_config/product-full.xml
+https://github.com/boxalino/rtux-integration-magento2/blob/3.1.2/etc/di_config/product-full.xml
 
 Each of the _docHandlers_ defined on the _ProductIntegrationHandlerInterface_ will export in the given order the content required for the processing of the data index.
 
@@ -24,9 +24,9 @@ Each of the _docHandlers_ defined on the _ProductIntegrationHandlerInterface_ wi
 Due to the dependency to data-integration-doc-php library, there are pre-included structures that are compatible with every integration mode and needs.
 
 For example, in order to add the boxalino:di:product:full command, the following must be added to your di.xml:
-https://github.com/boxalino/rtux-integration-magento2/blob/3.0.0/etc/di_config/product-command.xml
+https://github.com/boxalino/rtux-integration-magento2/blob/3.1.2/etc/di_config/product-command.xml
 
-> The above content for doc_product / product-full / product-command **is, respectively, available for the orders and users data export**. Please review the available structures in the di_config folder of the latest available tags for the rtux-integration-magento2 guidelines repository https://github.com/boxalino/rtux-integration-magento2/tree/3.0.0/etc/di_config
+> The above content for doc_product / product-full / product-command **is, respectively, available for the orders and users data export**. Please review the available structures in the di_config folder of the latest available tags for the rtux-integration-magento2 guidelines repository https://github.com/boxalino/rtux-integration-magento2/tree/3.1.2/etc/di_config
 
 
 ### Console Command
