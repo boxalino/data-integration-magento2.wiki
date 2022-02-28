@@ -23,22 +23,25 @@ Decide how your project is supposed to handle delta syncs:
 
 ### 1. Declare the delta document handlers
 For example, in the case of the doc_product, the following doc_X files are available out of the box:
-https://github.com/boxalino/rtux-integration-magento2/blob/3.1.2/etc/di_config/product_delta.xml
+https://github.com/boxalino/rtux-integration-magento2/blob/3.1.2/etc/di_config/product-delta.xml
+
+##### *Review the desired _timeout_ for the SYNC request*
+For example, if your setup exports multiple accounts in a sequence - set a lower value as to not wait for the _success response from the endpoint_
 
 ### 2. Add the relevant definitions for your integration method
 **Based on the chosen integration option, review the relevant content from the [di-config](https://github.com/boxalino/rtux-integration-magento2/tree/3.1.2/etc/di_config) folder**
 
 ##### 1. For cli-command only
-Use the files `<type>-delta.xml` and `<type>-command.xml`, for each **type**: _product_,_order_,_user_
+Use the files `<type>-delta.xml` and `<type>-command.xml`, for each **<type>**: _product_,_order_,_user_
 
 ##### 2. For indexer only
-Use the files `<type>-delta.xml` and `indexer-<type>.xml`, `cron-indexer.xml` for each **type**: _product_,_order_,_user_
+Use the files `<type>-delta.xml` and `indexer-<type>.xml`, `crontab-indexer.xml` for each **<type>**: _product_,_order_,_user_
 
 ##### 3. For MVIEW integration
-Use the files `<type>-delta.xml`, `indexer-<type>.xml`, `mview-<type>.xml`, `cron-mview.xml` for each **type**: _product_,_order_,_user_
+Use the files `<type>-delta.xml`, `indexer-<type>.xml`, `mview-<type>.xml`, `crontab-mview.xml` for each **<type>**: _product_,_order_,_user_
 
 ##### 4. For MVIEW CLI integration
-Use the files `<type>-delta.xml`, `indexer-<type>.xml`, `mview-<type>.xml`, `di-delta-mview.xml` for each **type**: _product_,_order_,_user_
+Use the files `<type>-delta.xml`, `indexer-<type>.xml`, `mview-<type>.xml`, `di-delta-mview.xml` for each **<type>**: _product_,_order_,_user_
 
 ### 3. Review the di-delta full configurations
 If you add the bellow services definitions to your di.xml, the delta CLI commands will be available for all content types:
