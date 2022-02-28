@@ -23,8 +23,18 @@ Each of the _docHandlers_ defined on the _ProductIntegrationHandlerInterface_ wi
 ##### 3. Declare a CLI command
 Due to the dependency to data-integration-doc-php library, there are pre-included structures that are compatible with every integration mode and needs.
 
-For example, in order to add the boxalino:di:product:full command, the following must be added to your di.xml:
+###### a) CLI Command Integration
+For example, in order to add the `boxalino:di:full:product` command, the following must be added to your di.xml:
 https://github.com/boxalino/rtux-integration-magento2/blob/3.1.2/etc/di_config/product-command.xml
+
+###### a) MVIEW CLI Command Integration
+We recommend to use the MVIEW CLI command if/when your delta integration is:
+a) using the MVIEW indexer
+b) the crontab to clear changelog is not integrated
+
+For example, in order to add the `boxalino:di:full:mview:product` command, the following must be added to your di.xml:
+https://github.com/boxalino/rtux-integration-magento2/blob/3.1.2/etc/di_config/di-full-mview.xml
+
 
 > The above content for doc_product / product-full / product-command **is, respectively, available for the orders and users data export**. Please review the available structures in the di_config folder of the latest available tags for the rtux-integration-magento2 guidelines repository https://github.com/boxalino/rtux-integration-magento2/tree/3.1.2/etc/di_config
 
