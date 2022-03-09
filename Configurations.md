@@ -19,6 +19,7 @@ Boxalino Account Name, ApiKey and the ApiSecret are provided by Boxalino on your
    * _Product_ will control the full product data sync, if it has been integrated.
    * _Customer_ will control the full user data sync, if it has been integrated.
    * _Orders_ will control the full order data sync, if it has been integrated.
+   * _Dispatch Request Mode_ (disabled by default) must be enabled only when Boxalino confirms the BQ processing takes over 40-50min for the given account
    * _Boxalino Endpoint_ is the public service to which the full data syncs requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
 
 #### Delta Integration Configuration
@@ -26,6 +27,7 @@ Boxalino Account Name, ApiKey and the ApiSecret are provided by Boxalino on your
    * _Customer_ will control the delta user data sync, if it has been integrated.
    * _Orders_ will control the delta order data sync, if it has been integrated.
    * _Boxalino Endpoint_ is the public service to which the delta data syncs requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
+   * _Outsource_ will allow your delta to re-use latest available content for doc_attribute, doc_attribute_value & doc_language in between delta syncs
 
 > Full & Delta data integration processes can be handled with the use of CLI commands. Please review the wiki pages in regards to Integrations.
 
