@@ -18,3 +18,5 @@ For further requirements on running FULL data syncs, review [Integration:Full pa
 
 For further requirements on running DELTA data syncs, review [Integration:Delta page]
 (https://github.com/boxalino/data-integration-magento2/wiki/Integration:-Delta)
+
+> A sample preview for a complete integration of the default configurations will look like [di.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/di.xml) or [di-mview.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/di-mview.xml)
