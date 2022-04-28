@@ -2,6 +2,10 @@
 
 https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Strategies#DELTA-DATA-INTEGRATION
 
+> A sample preview for a complete integration of the default configurations will look like [di.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/di.xml) or [di-mview.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/di-mview.xml)
+
+In the bellow steps, each of the added service and sections is reviewed :) 
+
 ## Integration
 This repository will provide the elements used for creating the console command, mview and indexer definition.
 This will facilitate dynamic configuration for your project and will provide the recommended plug-and-play flow.
@@ -22,8 +26,9 @@ Decide how your project is supposed to handle delta syncs:
 
 
 ### 1. Declare the delta document handlers
-For example, in the case of the doc_product, the following doc_X files are available out of the box:
+For example, in the case of the doc_product, the following doc_**X** files are available out of the box:
 https://github.com/boxalino/rtux-integration-magento2/blob/3.1.2/etc/di_config/product-delta.xml
+(same for order-delta.xml & user-delta.xml)
 
 ##### *Review the desired _timeout_ for the SYNC request*
 For example, if your setup exports multiple accounts in a sequence - set a lower value as to not wait for the _success response from the endpoint_
