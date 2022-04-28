@@ -12,6 +12,10 @@ This will facilitate dynamic configuration for your project and will provide the
 For example, in the case of the doc_product, the following properties are available out of the box:
 https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_product.xml
 
+* Make sure to declare the `brand` property [here](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_product.xml#L47)
+* Make sure to configure the `images` export [here](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_product.xml#L55)
+* Make sure to configure the `media images` export [here](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_product.xml#L62)
+
 **Since the integration is done in your own integration layer, you can customize each property handler and data provider autonomously of available guidelines.**
 
 ##### 2. Declare which documents are loaded for a given integration mode
