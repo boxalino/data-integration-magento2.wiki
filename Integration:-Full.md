@@ -2,6 +2,11 @@
 
 https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Strategies#FULL-DATA-INTEGRATION
 
+
+> A sample preview for a complete integration of the default configurations will look like [di.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/di.xml) or [di-mview.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/di-mview.xml)
+
+In the bellow steps, each of the added service and sections is reviewed :) 
+
 ## Integration
 This repository will provide the elements used for creating the console command.
 This will facilitate dynamic configuration for your project and will provide the recommended plug-and-play flow.
