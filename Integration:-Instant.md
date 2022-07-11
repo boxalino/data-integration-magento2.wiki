@@ -43,7 +43,10 @@ https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/
 ### 4. Add the _instant_ view to your mview.xml
 https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/mview-product.xml#L24
 
-### 5. Configure the CLI command elements 
+### 5. Update the indexer mode to "Update by Schedule"
+`php bin/magento indexer:set-mode schedule boxalino_di_instant_product`
+
+### 6. Configure the CLI command elements 
 1. [the MVIEW ID on the CLI service](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/di-instant.xml#L32)
 2. [the MVIEW ID RESOURCE for MVIEW service](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/di-instant.xml#L38)
 3. [Add the CLI command to list of available commands](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/di-instant.xml#L46)
