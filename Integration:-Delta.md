@@ -25,9 +25,13 @@ Decide how your project is supposed to handle delta syncs:
 * Magento2 flaggs the entity ids (product, order, user) that have suffered any changes based on the configured subscribers/listeners ([sample of an mview.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/mview-product.xml))
 * All e-shop accounts are exported in a loop (because the entity ids are flagged globally)
 * The flow is: 
+
 ** 1. reading all MVIEW backlog IDs [step #1](https://github.com/boxalino/data-integration-magento2/blob/1.3.0/Framework/Console/AbstractMviewDataIntegration.php#L74)
+
 ** 2. logging identified information (IDs and affected IDs - example children or parents of products), 
+
 ** 3. exporting the affected IDs [step #3](https://github.com/boxalino/data-integration-magento2/blob/1.3.0/Framework/Console/AbstractMviewDataIntegration.php#L76)
+
 ** 4. After a succesfull export for all accounts - the mview version ID is updated, the mview table is cleared [step#4](https://github.com/boxalino/data-integration-magento2/blob/1.3.0/Framework/Console/AbstractMviewDataIntegration.php#L80)
 
 #### Notes on using the CLI commands
