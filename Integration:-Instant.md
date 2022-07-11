@@ -53,6 +53,8 @@ https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/
 2. [the MVIEW ID RESOURCE for MVIEW service](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/di-instant.xml#L38)
 3. [Add the CLI command to list of available commands](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/di-instant.xml#L46)
 
+### 7. Update the DI configurations
+https://github.com/boxalino/data-integration-magento2/wiki/Configurations#instant-update-configuration
 
 ####
 
