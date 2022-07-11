@@ -4,6 +4,7 @@ https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Stra
 
 ## Integration
 In Magento2, in order to use _instant updates_ - the MVIEW ("Update by Schedule" indexer mode) must be enabled.
+**Use tag "boxalino/data-integration-magento2":"~1.3.0"**
 
 For the purpose of extending available integration with the _instant_ functionality, only the di.xml is to be updated:
 1. Decide which properties must be exported (ex: stock, visibility, status, etc) and enable the instant mode on the property handlers.
