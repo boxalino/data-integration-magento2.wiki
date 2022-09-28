@@ -22,9 +22,10 @@ Decide how your project is supposed to handle delta syncs:
 4. **With the use of the MVIEW CLI command** : updates the flagged IDs in the designated MVIEW tables
 
 #### Notes on using the MVIEW indexer:
-1. Magento2 flaggs the entity ids (product, order, user) that have suffered any changes based on the configured subscribers/listeners ([sample of an mview.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/mview-product.xml))
-2. All e-shop accounts are exported in a loop (because the entity ids are flagged globally)
-3. The flow is: 
+1. The indexer mode must be set to mode `scheduler` (ex: `php bin/magento indexer:set-mode schedule boxalino_di_delta_product`)
+2. Magento2 flaggs the entity ids (product, order, user) that have suffered any changes based on the configured subscribers/listeners in mview.xml ([sample of an mview.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/mview-product.xml))
+3. All e-shop accounts are exported in a loop (because the entity ids are flagged globally)
+4. The flow is: 
 * reading all MVIEW backlog IDs [step #1](https://github.com/boxalino/data-integration-magento2/blob/1.3.0/Framework/Console/AbstractMviewDataIntegration.php#L74)
 * logging identified information (IDs and affected IDs - example children or parents of products), 
 * exporting the affected IDs [step #3](https://github.com/boxalino/data-integration-magento2/blob/1.3.0/Framework/Console/AbstractMviewDataIntegration.php#L76)
