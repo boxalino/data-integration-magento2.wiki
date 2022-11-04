@@ -9,7 +9,7 @@ Boxalino Account Name, ApiKey and the ApiSecret are provided by Boxalino on your
    * _Status_ : must be activated on the Website that use the new DI strategy.
    * _Boxalino Account_ is provided by Boxalino on your account kick-off.
    * _API KEY / Secret_ use the [API credentials with the admin role](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/713785345/API+Credentials#Roles) (found in Intelligence Admin)
-   * When **"_Use Development Data Index_"** is enabled, the exporter will update the [dev data index](https://github.com/boxalino/exporter-magento2/wiki/SOLR-data-indexes). 
+   * When **"_Use Development Data Index_"** (_dev flag_) is enabled, the exporter will update the [dev data index](https://github.com/boxalino/exporter-magento2/wiki/SOLR-data-indexes). 
    * _Test mode_, when enabled, will log the content of the export in a <root>/var/log/boxalino-di-**env**.log file
    * Product, Orders and Customers export the data based on the configured _Data Integration Batch Size_. The purpose is to minimize the load on your server (so content will get exported in batches of the configured size). Set a higher value (100000) if you do not need the batch export.
 
