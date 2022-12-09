@@ -29,6 +29,8 @@ Boxalino Account Name, ApiKey and the ApiSecret are provided by Boxalino on your
    * _Boxalino Endpoint_ is the public service to which the delta data syncs requests are made. [Please review the public Boxalino documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/394559761/Sync+Request#Request-Definition)
    * _Outsource_ will allow your delta to re-use latest available content for doc_attribute, doc_attribute_value & doc_language in between delta syncs
 
+> **Enabling the _outsource_ mode is only recommended on environments that have regular full data exports.**
+
 > Full & Delta data integration processes can be handled with the use of CLI commands. Please review the wiki pages in regards to Integrations.
 
 #### Instant Update Configuration
