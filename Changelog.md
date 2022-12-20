@@ -12,3 +12,15 @@ Added 3 new logging files (_must be enabled in the integration layer_):
  * (when test=true) info on SYNC REQUEST 
  ** the other logs for intermediary steps are available in the default file (boxalino-di.log)
 
+**Make the following updates to use isolated log file per sync mode**:
+ 1. full logger - `Boxalino\DataIntegration\Logger\Full\Logger` to be used for the following services in di.xml:
+*  `ProductIntegrationHandlerInterface`
+*  `OrderIntegrationHandlerInterface`
+*  `UserIntegrationHandlerInterface`
+ 2. delta logger - `Boxalino\DataIntegration\Logger\Delta\Logger` to be used for the following services in di.xml:
+*  `ProductDeltaIntegrationHandlerInterface`
+*  `OrderDeltaIntegrationHandlerInterface`
+*  `UserDeltaIntegrationHandlerInterface`
+ 3. instant logger - `Boxalino\DataIntegration\Logger\Instant\Logger` to be used for the following services in di.xml:
+*  `ProductInstantIntegrationHandlerInterface`
+
