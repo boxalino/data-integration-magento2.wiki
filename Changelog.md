@@ -29,3 +29,4 @@ Added 3 new logging files (_must be enabled in the integration layer_):
 
 the conversion happens here [data-integration-magento2/DiIntegrationThresholdTrait.php at master · boxalino/data-integration-magento2](https://github.com/boxalino/data-integration-magento2/blob/master/Service/Integration/DiIntegrationThresholdTrait.php#L43)
 
+> This feature is included with the purpose of removing the _filter by ids in the database_ `IN (<ids>)`, thus optimizing the SQL performance. It is only valuable on integrations when there are more than 12-15k product updates for a delta.
