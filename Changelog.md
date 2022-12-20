@@ -24,3 +24,8 @@ Added 3 new logging files (_must be enabled in the integration layer_):
  3. instant logger - `Boxalino\DataIntegration\Logger\Instant\Logger` to be used for the following services in di.xml:
 *  `ProductInstantIntegrationHandlerInterface`
 
+## Delta-Full Conversion
+`fullConversionThreshold` is of type number; must be set to a reasonable value for your project per latest limits discovery (>11k, <16k) [rtux-integration-magento2/di.xml at master · boxalino/rtux-integration-magento2](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/di.xml#L187) 
+
+the conversion happens here [data-integration-magento2/DiIntegrationThresholdTrait.php at master · boxalino/data-integration-magento2](https://github.com/boxalino/data-integration-magento2/blob/master/Service/Integration/DiIntegrationThresholdTrait.php#L43)
+
