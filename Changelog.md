@@ -5,6 +5,9 @@ Upgrade to `boxalino/data-integration-doc-php:4.0.0` - memory improvement by not
 ### Integration Update
 Remove the definition of `docHandlers` from the di.xml (as seen in [this commit](https://github.com/boxalino/rtux-integration-magento2/commit/a6766d6ba2638d542d9aa5fd81a304ff622e7b06))
 
+### Configuration
+The configuration path have been [updated from camelCase to snake_case](https://github.com/boxalino/data-integration-magento2/commit/6aaedaa4874c9a4900f0ea48355eefcf21ec1db8). The new keys are: `apiKey` -> `api_key`, `apiSecret` -> `api_secret`, `devIndex` -> `is_dev`, `isTest` -> `is_test`, `batchSize` -> `batch_size`.
+
 #  1.5.1
 ### Logging
 Added 3 new logging files (_must be enabled in the integration layer_):
