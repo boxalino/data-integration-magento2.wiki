@@ -1,15 +1,15 @@
 #  2.0.0
-### Dependencies
+## Dependencies
 Upgrade to `boxalino/data-integration-doc-php:4.0.0` - memory improvement by not using [`object_get_vars`](https://bugs.php.net/bug.php?id=79392&edit=1) for dynamic generation of the data structure. 
 
 ### Integration Update
 Remove the definition of `docHandlers` from the di.xml (as seen in [this commit](https://github.com/boxalino/rtux-integration-magento2/commit/a6766d6ba2638d542d9aa5fd81a304ff622e7b06))
 
-### Configuration
+## Configuration
 The configuration path have been [updated from camelCase to snake_case](https://github.com/boxalino/data-integration-magento2/commit/6aaedaa4874c9a4900f0ea48355eefcf21ec1db8). The new keys are: `apiKey` -> `api_key`, `apiSecret` -> `api_secret`, `devIndex` -> `is_dev`, `isTest` -> `is_test`, `batchSize` -> `batch_size`. This change will allow to convert configuration paths to environment variable names.
 
 #  1.5.1
-### Logging
+## Logging
 Added 3 new logging files (_must be enabled in the integration layer_):
  * only the top-level logs are registered:
    * `Boxalino DI: Mview information: at the beginning of the sync`
@@ -21,7 +21,7 @@ Added 3 new logging files (_must be enabled in the integration layer_):
    * `Boxalino DI: Clearing the boxalino_di:boxalino_di_delta_product  changelog for version older than Y`
  * (when test=true) info on SYNC REQUEST 
    * the other logs for intermediary steps are available in the default file (boxalino-di.log)
-
+### Integration Update
 **Make the following updates to use isolated log file per sync mode**:
  1. full logger - `Boxalino\DataIntegration\Logger\Full\Logger` to be used for the following services in di.xml:
 *  `ProductIntegrationHandlerInterface`
