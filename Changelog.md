@@ -1,3 +1,10 @@
+#  2.0.0
+### Dependencies
+Upgrade to `boxalino/data-integration-doc-php:4.0.0` - memory improvement by not using [`object_get_vars`](https://bugs.php.net/bug.php?id=79392&edit=1) for dynamic generation of the data structure. 
+
+### Integration Update
+Remove the definition of `docHandlers` from the di.xml (as seen in [this commit](https://github.com/boxalino/rtux-integration-magento2/commit/a6766d6ba2638d542d9aa5fd81a304ff622e7b06))
+
 #  1.5.1
 ### Logging
 Added 3 new logging files (_must be enabled in the integration layer_):
