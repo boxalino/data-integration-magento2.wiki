@@ -13,7 +13,9 @@ In order to assist with further extensions:
 1. use the Model [GenericDataProvider](https://github.com/boxalino/data-integration-magento2/blob/master/Model/DataProvider/Document/GenericDataProvider.php) 
 2. use the Resource [GenericResourceProvider](https://github.com/boxalino/data-integration-magento2/blob/master/Model/ResourceModel/Document/GenericResourceProvider.php).
 
-The generic service [GenericDocLineHandler](https://github.com/boxalino/data-integration-magento2/blob/master/Service/Document/GenericDocLineHandler.php) has been created as a virtual type (check the sample xml).
+The generic service [GenericDocLineHandler](https://github.com/boxalino/data-integration-magento2/blob/master/Service/Document/GenericDocLineHandler.php) has been created as a virtual type (follow the sample xml).
+
+> Note: the console commands are supported as `boxalino:di:full:user_selection`, `boxalino:di:full:user_generated_content`, `boxalino:di:full:content` and the respective `delta`.
 
 
 # 2.1.0
