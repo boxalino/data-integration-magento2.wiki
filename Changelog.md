@@ -7,7 +7,7 @@ Must use `boxalino/data-integration-doc-php:5.0.0` or newer.
 
 ## Integration Update
 As an integrator, check the already available samples for [doc_user_selection (Wishlist export)](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_user_selection.xml) & [doc_user_generated_content (Review export)](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_user_generated_content.xml). 
-In the integration layer, create the Model & Resource required for any other data-type exports. In order to assist with further extensions, the Model [GenericDataProvider](https://github.com/boxalino/data-integration-magento2/blob/master/Model/DataProvider/Document/GenericDataProvider.php) and the Resource [GenericResourceProvider](https://github.com/boxalino/data-integration-magento2/blob/master/Model/ResourceModel/Document/GenericResourceProvider.php) can be used as base.
+In the integration layer, create the Model & Resource required for any other data-type exports. In order to assist with further extensions, the Model [GenericDataProvider](https://github.com/boxalino/data-integration-magento2/blob/master/Model/DataProvider/Document/GenericDataProvider.php) and the Resource [GenericResourceProvider](https://github.com/boxalino/data-integration-magento2/blob/master/Model/ResourceModel/Document/GenericResourceProvider.php) can be used as base. The generic service [GenericDocLineHandler](https://github.com/boxalino/data-integration-magento2/blob/master/Service/Document/GenericDocLineHandler.php) has been created as a virtual type (check the sample xml).
 
 
 # 2.1.0
