@@ -1,3 +1,20 @@
+# 3.0.0
+## Details
+Provides generic samples & structures for the client to be able to export content for doc_content, doc_user_generated_content & doc_user_selection. 
+
+## Dependencies
+Must use `boxalino/data-integration-doc-php:5.0.0` or newer.
+
+## Integration Update
+As an integrator, check the already available samples for [doc_user_selection (Wishlist export)](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_user_selection.xml) & [doc_user_generated_content (Review export)](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_user_generated_content.xml). 
+In the integration layer, create the Model & Resource required for any other data-type exports. In order to assist with further extensions, the Model [GenericDataProvider](https://github.com/boxalino/data-integration-magento2/blob/master/Model/DataProvider/Document/GenericDataProvider.php) and the Resource [GenericResourceProvider](https://github.com/boxalino/data-integration-magento2/blob/master/Model/ResourceModel/Document/GenericResourceProvider.php) can be used as base.
+
+
+# 2.1.0
+## Dependencies
+PHP 8.3 compatibility check.
+Follow the [composer.json](https://github.com/boxalino/rtux-integration-magento2/blob/4.0.0/composer.json) from our Integration samples for further details. No other integration updates/changes.
+
 #  2.0.0
 ## Dependencies
 Upgrade to `boxalino/data-integration-doc-php:4.0.0` - memory improvement by not using [`object_get_vars`](https://bugs.php.net/bug.php?id=79392&edit=1) for dynamic generation of the data structure. 
