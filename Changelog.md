@@ -5,7 +5,10 @@ Provides generic samples & structures for the client to be able to export conten
 ## Dependencies
 Must use `boxalino/data-integration-doc-php:5.0.0` or newer.
 
-## Integration Update
+## Backwards-Compatibility check
+There have been changes for the product entity resource (as seen [here](https://github.com/boxalino/data-integration-magento2/commit/fc37ae8cd0b32d7e532bf47d7396fa55a0e2b94a#diff-b0d963dbcd7a3ef03a05934910ef6271155ceaf814520a038a32056b81d2277d)). If you have created your own resources, based of the plugin traits, take note of the change: `_getEntityByWebsiteIdSelect` >> `_getProductEntityByWebsiteIdSelect` and `getRelationEntityTypeSelect` >> `getProductRelationEntityTypeSelect` 
+
+## Integration Update (to enable doc_X exports)
 As an integrator, check the already available samples for [doc_user_selection (Wishlist export)](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_user_selection.xml) & [doc_user_generated_content (Review export)](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di_config/doc_user_generated_content.xml). 
 
 In the integration layer, create the Model & Resource required for any other data-type exports.
