@@ -1,3 +1,15 @@
+# 4.0.0
+## Details
+1. Provides an update to logging flow: there is a file for each sync type (product, order, user, others). Additionally, there is a file for _product delta_, _product instant_ and _others delta_ (ex: user_generated_content, etc).
+
+2. Updates to timeouts for LOADBYCHUNKURL call.
+
+## Dependencies
+Must use `boxalino/data-integration-doc-php:6.0.0` or newer.
+
+## Integration Update
+Due to logging flow update, make sure to migrate the di.xml changes from [this commit](https://github.com/boxalino/rtux-integration-magento2/commit/599e06180e71891ac2776c18a0fca07f85363297) 
+
 # 3.0.0
 ## Details
 Provides generic samples & structures for the client to be able to export content for doc_content, doc_user_generated_content & doc_user_selection. 
