@@ -7,7 +7,7 @@
 ## Dependencies
 Must use `boxalino/data-integration-doc-php:6.0.0` or newer.
 
-## Integration Update
+## Integration Update (logger)
 Due to logging flow update, make sure to migrate the di.xml changes from [this commit](https://github.com/boxalino/rtux-integration-magento2/commit/599e06180e71891ac2776c18a0fca07f85363297) : 
 1. Remove the `logger` from `Boxalino\DataIntegration\Service\Document\Attribute\IntegrationPropertyHandlerAbstract`
 2. Remove the `logger` from `Boxalino\DataIntegration\Service\Document\AttributeValue\IntegrationPropertyHandlerAbstract`
