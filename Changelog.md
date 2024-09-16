@@ -8,7 +8,20 @@
 Must use `boxalino/data-integration-doc-php:6.0.0` or newer.
 
 ## Integration Update
-Due to logging flow update, make sure to migrate the di.xml changes from [this commit](https://github.com/boxalino/rtux-integration-magento2/commit/599e06180e71891ac2776c18a0fca07f85363297) 
+Due to logging flow update, make sure to migrate the di.xml changes from [this commit](https://github.com/boxalino/rtux-integration-magento2/commit/599e06180e71891ac2776c18a0fca07f85363297) : 
+1. Remove the `logger` from `Boxalino\DataIntegration\Service\Document\Attribute\IntegrationPropertyHandlerAbstract`
+2. Remove the `logger` from `Boxalino\DataIntegration\Service\Document\AttributeValue\IntegrationPropertyHandlerAbstract`
+3. Add `<argument name="logger" xsi:type="object">Boxalino\DataIntegration\Logger\Full\Logger</argument>` to `Boxalino\DataIntegrationDoc\Service\Integration\ProductIntegrationHandlerInterface`
+4. Add `<argument name="logger" xsi:type="object">Boxalino\DataIntegration\Logger\Delta\Logger</argument>` to `Boxalino\DataIntegrationDoc\Service\Integration\ProductDeltaIntegrationHandlerInterface`
+5. Add `<argument name="logger" xsi:type="object">Boxalino\DataIntegration\Logger\Instant\Logger</argument>` to `Boxalino\DataIntegrationDoc\Service\Integration\ProductInstantIntegrationHandlerInterface`
+6. Remove `logger` from `Boxalino\DataIntegration\Service\Document\Order\IntegrationPropertyHandlerAbstract`
+7. Add `<argument name="logger" xsi:type="object">Boxalino\DataIntegration\Logger\Order\Logger</argument>` to `Boxalino\DataIntegrationDoc\Service\Integration\OrderIntegrationHandlerInterface`
+8. Add `<argument name="logger" xsi:type="object">Boxalino\DataIntegration\Logger\Order\Logger</argument>` to `Boxalino\DataIntegrationDoc\Service\Integration\OrderDeltaIntegrationHandlerInterface`
+9. Remove `logger` from `Boxalino\DataIntegration\Service\Document\User\IntegrationPropertyHandlerAbstract`
+10. Add `<argument name="logger" xsi:type="object">Boxalino\DataIntegration\Logger\User\Logger</argument>` to `Boxalino\DataIntegrationDoc\Service\Integration\UserIntegrationHandlerInterface`
+11. Add `<argument name="logger" xsi:type="object">Boxalino\DataIntegration\Logger\User\Logger</argument>` to `Boxalino\DataIntegrationDoc\Service\Integration\UserDeltaIntegrationHandlerInterface`
+12. Remove `logger` from `Boxalino\DataIntegration\Service\Document\UserGeneratedContent\Review`
+13. Remove `logger` from `Boxalino\DataIntegration\Service\Document\UserSelection\Wishlist`
 
 # 3.0.0
 ## Details
