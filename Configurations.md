@@ -16,7 +16,7 @@ Boxalino Account Name, ApiKey and the ApiSecret are provided by Boxalino on your
    * _Test mode_, when enabled, will log the content of the export in a <root>/var/log/boxalino-di-**env**.log file
    * Orders and Customers export the data based on the configured _Data Integration Batch Size_. The purpose is to minimize the load on your server (so content will get exported in batches of the configured size). Set a higher value (100000) if you do not need the batch export.
 
-> The products are not exported in batches/chunks because of the product nesting. If at the level of the project is identified that nesting is not an issue (`catalog_product_relation` and `catalog_product_super_X`), the batch can be enabled by updating the injected service with [`useChunk: true`](https://github.com/boxalino/data-integration-magento2/blob/master/Service/Document/Product/DocHandler.php#L380)
+> The products are not exported in batches/chunks because of the product nesting. If at the level of the project is identified that nesting is not an issue (`catalog_product_relation` and `catalog_product_super_X`), the batch can be enabled by updating the injected service with [`useChunk: true`](https://github.com/boxalino/data-integration-magento2/blob/master/Service/Document/Product/DocHandler.php#L392)
 
 #### Full Data Integration Configuration
    * _Product_ will control the full product data sync, if it has been integrated.
