@@ -62,7 +62,8 @@ Optionally, you can configure different run-times for different accounts on your
 `` php bin/magento boxalino:di:full:product <account-name> ``
 
 ## Exporting product data in chunk
-When there are no complicated relationships between products , the product data can be exported in batch.
+When there are no complicated relationships between products (ex: configurable items with many children, grouped products and other relations available in catalog_product_relation and catalog_product_super_X) - the batch can be enabled.
+
 In order to achieve this, it is required to update preference for the **DocProductHandlerInterface service**.
 
 > NOTE: review the di.xml from this repository to identify what definitions are currently set. The shared snippet might not be up-to-date.
