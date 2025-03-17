@@ -60,3 +60,42 @@ This is helpful when the project relies on server crons.
 Optionally, you can configure different run-times for different accounts on your e-shop:
 
 `` php bin/magento boxalino:di:full:product <account-name> ``
+
+## Exporting product data in chunk
+When there are no complicated relationships between products , the product data can be exported in batch.
+In order to achieve this, it is required to update preference for the **DocProductHandlerInterface service**.
+
+> NOTE: review the di.xml from this repository to identify what definitions are currently set. The shared snippet might not be up-to-date.
+```
+<preference for="Boxalino\DataIntegrationDoc\Service\Integration\Doc\DocProductHandlerInterface" type="<YOUR-INTEGRATION-LAYER-NAMESPACE>\Service\Document\Product\DocHandler"/>
+    <type name="<YOUR-INTEGRATION-LAYER-NAMESPACE>\Service\Document\Product\DocHandler">
+        <arguments>
+            <argument name="logger" xsi:type="object">Boxalino\DataIntegration\Logger\Logger</argument>
+        </arguments>
+    </type>
+```
+
+In the created `Product\DocHandler` file, you should rewrite the `useChunk` function.
+```
+<?php declare(strict_types=1);
+namespace <YOUR-INTEGRATION-LAYER-NAMESPACE>\Service\Document\Product;
+
+use Boxalino\DataIntegration\Service\Document\Product\DocHandler as OriginalDocHandler;
+
+class DocHandler extends OriginalDocHandler 
+{
+
+    /**
+    * Rewritten to export product data in chunks
+    * The chunk size is configured in boxalino_di/di_config/batch_size (same used for product/order/users)
+    *
+    * @return bool
+    */
+    public function chunk() : bool
+    {
+        return true;
+    }
+
+
+}
+```
